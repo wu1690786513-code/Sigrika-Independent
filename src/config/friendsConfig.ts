@@ -258,10 +258,19 @@ export const friendsConfig: FriendLink[] = [
 	"enabled": true
 	},
 	{
-	"title": "Sigrika",
-	"imgurl": "https://sigrika.fans/avatar.avif",
+	"title": "栖风镇",
+	"imgurl": "https://sigrika.fans/world/windmill-icon.svg",
 	"desc": "海洛耙耙柑批发中~",
 	"siteurl": "https://sigrika.fans/",
+	"tags": ["博客"],
+	"weight": 8,
+	"enabled": true
+	},
+	{
+	"title": "HZH",
+	"imgurl": "https://clannad.top/favicon.png",
+	"desc": "Welcome to HZH",
+	"siteurl": "https://clannad.top/",
 	"tags": ["博客"],
 	"weight": 8,
 	"enabled": true
