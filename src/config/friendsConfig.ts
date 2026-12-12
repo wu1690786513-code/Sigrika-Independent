@@ -4,6 +4,7 @@ import type { FriendLink, FriendsPageConfig } from "../types/friendsConfig";
 // 2026年6月12日23:47:48
 // 2026年6月13日23:55:50
 // 2026年6月14日00:09:03
+// 2026年12月12日19:19:51
 // 友链页面配置
 export const friendsPageConfig: FriendsPageConfig = {
 	// 页面标题，如果留空则使用 i18n 中的翻译
